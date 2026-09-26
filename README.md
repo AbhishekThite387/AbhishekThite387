@@ -1,19 +1,21 @@
-<h1 align="center">Hi 👋, I'm Abhishek Thite </h1>
+<h1 align="center">Hi 👋, I'm Abhishek Thite</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2E9EF7&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;DevOps+%26+Cloud+Enthusiast;Building+Scalable+Web+Applications;Automating+Cloud+Infrastructure" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2E9EF7&center=true&vCenter=true&width=800&lines=DevOps+%26+Cloud+Engineer;Automating+Cloud+Infrastructure;Building+CI%2FCD+Pipelines;Full+Stack+Developer;Building+Scalable+Web+Applications" alt="Typing SVG" />
 </p>
 
 <hr>
 
 ## 🚀 About Me
 
-- 💻 Building **full-stack web applications** using **React.js, Node.js, Express.js, FastAPI, and MongoDB**
 - ☁️ Building and deploying **cloud-native applications** using **AWS, Docker, Kubernetes & Terraform**
-- ⚙️ Automating development and deployment workflows with **CI/CD, GitHub Actions & Jenkins**
-- 🔐 Interested in **secure APIs, cloud infrastructure, DevSecOps, and scalable applications**
-- 🌱 Continuously improving my skills in **Full Stack Development, Cloud & DevOps**
-- 🤝 Open to collaborating on **Full Stack, DevOps, Cloud, and open-source projects**
+- ⚙️ Automating infrastructure and deployment workflows with **CI/CD, GitHub Actions & Jenkins**
+- 🔄 Working with **Kubernetes, Helm, ArgoCD, monitoring and GitOps**
+- 🐧 Working with **Linux, Bash scripting, networking and troubleshooting**
+- 💻 Building **full-stack web applications** using **React.js, Node.js, Express.js, FastAPI, and MongoDB**
+- 🔐 Exploring **DevSecOps, cloud security, scalable infrastructure and automation**
+- 🌱 Continuously improving my skills in **DevOps, Cloud & Full Stack Development**
+- 🤝 Open to collaborating on **DevOps, Cloud, Full Stack and open-source projects**
 - 📫 Reach me at [thiteabhi443@gmail.com](mailto:thiteabhi443@gmail.com)
 
 <hr>
