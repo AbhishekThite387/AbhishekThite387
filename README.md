@@ -69,20 +69,13 @@ DevSecOps & Monitoring
 <hr>
 
 
-## 📊 GitHub Activity
+
+## 📊 GitHub Contributions
 
 <p align="center">
   <img
-    src="https://gh-heat.anishroy.com/api/AbhishekThite387/svg?theme=green&darkMode=true"
-    alt="Abhishek Thite's GitHub Contributions"
-    width="100%"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AbhishekThite387&theme=github-compact&hide_border=true&custom_title=GitHub%20Activity"
-    alt="Abhishek Thite's GitHub Activity Graph"
+    src="https://jandi.firejune.io/AbhishekThite387?scheme=dark&dark=0d1117"
+    alt="AbhishekThite387 GitHub Contribution Calendar"
     width="100%"
   />
 </p>
