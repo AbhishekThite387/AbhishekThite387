@@ -68,16 +68,8 @@ DevSecOps & Monitoring
 <hr>
 <hr>
 
-📊 GitHub Activity
 
-<p align="center">   <img     src="https://gh-heat.anishroy.com/api/AbhishekThite387/svg?theme=green&darkMode=true"     alt="Abhishek Thite's GitHub Contributions"     width="100%"   /> </p>
-
-<p align="center">   <img     src="https://github-readme-activity-graph.vercel.app/graph?username=AbhishekThite387&theme=github-compact&hide_border=true&custom_title=GitHub%20Activity"     alt="Abhishek Thite's GitHub Activity Graph"     width="100%"   /> </p>
-
-<hr>
-<hr>
-
-## 📊 Activity Graph
+## 📊 GitHub Activity
 
 <p align="center">
   <img
@@ -89,12 +81,11 @@ DevSecOps & Monitoring
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=AbhishekThite387&theme=github-compact&hide_border=true&custom_title=Activity%20Graph&from=2026-02-15&to=2026-08-15"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AbhishekThite387&theme=github-compact&hide_border=true&custom_title=GitHub%20Activity"
     alt="Abhishek Thite's GitHub Activity Graph"
     width="100%"
   />
 </p>
-
 
 <hr>
 
