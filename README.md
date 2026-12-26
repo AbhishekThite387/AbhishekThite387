@@ -66,6 +66,7 @@ DevSecOps & Monitoring
 </p>
 
 <hr>
+<hr>
 
 📊 GitHub Activity
 
