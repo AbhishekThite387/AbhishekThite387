@@ -68,17 +68,16 @@ DevSecOps & Monitoring
 <hr>
 <hr>
 
-
-
 ## 📊 GitHub Contributions
 
 <p align="center">
   <img
-    src="https://jandi.firejune.io/AbhishekThite387?scheme=dark&dark=0d1117"
-    alt="AbhishekThite387 GitHub Contribution Calendar"
+    src="https://ghchart.rshah.org/26a641/AbhishekThite387"
+    alt="GitHub Contributions"
     width="100%"
   />
 </p>
+
 
 <hr>
 
