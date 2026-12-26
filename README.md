@@ -68,21 +68,10 @@ DevSecOps & Monitoring
 <hr>
 <hr>
 
-
 ## 📊 GitHub Contributions
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/AbhishekThite387/AbhishekThite387/output/heatmap-dark.svg"
-    />
-    <img
-      src="https://raw.githubusercontent.com/AbhishekThite387/AbhishekThite387/output/heatmap.svg"
-      alt="AbhishekThite387 GitHub Contribution Calendar"
-      width="100%"
-    />
-  </picture>
+  <img src="./contributions.svg" width="100%" alt="AbhishekThite387 GitHub Contribution Calendar" />
 </p>
 
 <hr>
