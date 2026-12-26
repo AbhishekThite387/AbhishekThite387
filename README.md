@@ -72,12 +72,11 @@ DevSecOps & Monitoring
 
 <p align="center">
   <img
-    src="https://ghchart.rshah.org/26a641/AbhishekThite387"
+    src="https://ghchart.xqsit94.in/dark:default/AbhishekThite387"
     alt="GitHub Contributions"
     width="100%"
   />
 </p>
-
 
 <hr>
 
