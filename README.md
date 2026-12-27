@@ -66,13 +66,6 @@ DevSecOps & Monitoring
 </p>
 
 <hr>
-<hr>
-
-## 📊 GitHub Contributions
-
-<p align="center">
-  <img src="./contributions.svg" width="100%" alt="AbhishekThite387 GitHub Contribution Calendar" />
-</p>
 
 <hr>
 
