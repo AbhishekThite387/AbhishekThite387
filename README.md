@@ -32,7 +32,7 @@
 
 🛠️ Tech Stack
 
-Cloud Platforms -
+Cloud Platforms
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="45" height="45"/>
